@@ -2,10 +2,12 @@ alert("Welcome to JS User! And Lets Add 2 Numbers");
 
 let num1 = Number(prompt("Enter your first Number"))
 let num2 = Number(prompt("Enter your second number"))    
-let result = num1 + num2;
+let Sum = num1 + num2;
+let subtraction = num1 - num2;
 
-alert("Result: " + result)
 
+alert("Sum: " + Sum)
+alert("Subtraction: " + subtraction)
 
 // Percentage calculate karne ke liye 
 
